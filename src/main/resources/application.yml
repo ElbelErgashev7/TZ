@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: user-university
+  jpa:
+    hibernate:
+      ddl-auto: update
+  datasource:
+    show-sql: true
+    username: postgres
+    password: 20030907
+    url: jdbc:postgresql://localhost:5432/tz
+
+jwt:
+  secret: "ho1VNQa0dQG9kpjlAvrjE3tq2UxWNo8uyl0Nycd9Mg4="
+  expiration: 86400000
+server:
+  port: 8081
